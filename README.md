@@ -18,4 +18,6 @@ O sistema permite criar diferentes categorias de ativos (como Ações e Veículo
 Basta executar o script Python diretamente.
 
 ```bash
-python app.py
+python app.py 
+ou 
+python3 app.py
